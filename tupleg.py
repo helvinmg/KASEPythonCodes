@@ -1,0 +1,13 @@
+#tuple
+T=(2,3,5,6,9,6,6,1,6)
+print(type(T))
+print(T[0])
+print(T[-1])
+print("count of 6: ",T.count(6))
+print("index of 6: ",T.index(6))
+eT=()#tuple()
+Tfromlist=tuple([1,2,3])
+oneT=(6,)
+print(type(eT))
+print(type(Tfromlist))
+print(type(oneT))
