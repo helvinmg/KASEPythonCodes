@@ -1,0 +1,14 @@
+L1=[1,2,3]
+L2=L1.copy()#shallow copy
+#L2=L1[0:] #shallow
+L1[-1]=30#this is not reflected on L2
+print("L1=",L1)
+print("L2=",L2)
+L3=[10,[1,2,3],30]
+L4=L3.copy()
+L3[0]=100#this is not reflected on L4
+print("L3=",L3)
+print("L4=",L4)
+L3[1][0]=100#this is reflected on L4
+print("L3=",L3)
+print("L4=",L4)
